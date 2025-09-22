@@ -4,10 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Movies</title>
-    <!-- Other meta information, links to CSS, scripts, etc. go here -->
+    <link href = "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel = "stylesheet">
 </head>
-<body>
+<body class = "bg-danger">
+
     <h1>Movie Tickets</h1>
+    <form id="frm-new-product" class="col-4 max-auto">
+            <div class="mb-3">
+                <label for="name" class="form-label">Movie title</label>
+                <input type ="text" name="name" class="form-control" id="name" aria-describedby="emailHelp">
+            </div>
+            <div class="mb-3">
+                <label for="price" class="form-label">Showtime</label>
+                <input type="number" name="price" class="form-control" id="price">
+            </div>
+            <div class="mb-3">
+                <label for="description" class="form-label">Available tickets</label>
+                <input type="text" name="description" class="form-control" id="description">
+            </div>
+            <button type="submit" class="btn btn-primary btn-sm">Buy ticket</button>
+        </form>
+        <div class="row">
+
+            <div class="col-8 mx-1">
+                <div class="row" id="product-container"></div>
+            </div>
+            <div class="col-3 border mx-1" id="product-view"></div>
+
+        </div>
+    </div>
     <div id="movie-details"></div>
 
 
