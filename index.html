@@ -8,32 +8,38 @@
 </head>
 <body class = "bg-danger">
 
-    <h1>Movie Tickets</h1>
-    <form id="frm-new-product" class="col-4 max-auto">
-            <div class="mb-3">
-                <label for="name" class="form-label">Movie title</label>
-                <input type ="text" name="name" class="form-control" id="name" aria-describedby="emailHelp">
-            </div>
-            <div class="mb-3">
-                <label for="price" class="form-label">Showtime</label>
-                <input type="number" name="price" class="form-control" id="price">
-            </div>
-            <div class="mb-3">
-                <label for="description" class="form-label">Available tickets</label>
-                <input type="text" name="description" class="form-control" id="description">
-            </div>
-            <button type="submit" class="btn btn-primary btn-sm">Buy ticket</button>
-        </form>
-        <div class="row">
+    <h1>Movies</h1>
+    <div class="container">
+        <side class ="film-menu">
+            <h2>Films</h2>
+            <ul id="films">
+            <li id=""placeholder">Film 1</li>
+            </ul>
+        </side>
 
-            <div class="col-8 mx-1">
-                <div class="row" id="product-container"></div>
-            </div>
-            <div class="col-3 border mx-1" id="product-view"></div>
-
-        </div>
     </div>
-    <div id="movie-details"></div>
+    <div class="movie-details">
+        <image id ="poster" src=""
+        style = "width:200px; height:auto;"></image>
+  
+        <div id="movie-details">
+            <h2>Film Title</h2>
+            <p><strong>Runtime:</strong><span id="runtime"></span>minutes</p>
+            <p><strong>Showtime:</strong><span id="showtime"></span></p>
+
+            <div class="tickets">
+                <p><strong>Available tickets:</strong><span id="tickets count"></span></p>
+                <button id="buy-ticket-btn">Buy Ticket</button>
+                </div>
+
+                <h3 class = "description-heading">Description</h3>
+                <p id="description">Film description goes here.</p>
+
+                </div>
+
+            </div>
+
+    </div>
 
 
     <script src="js/index.js"></script>
